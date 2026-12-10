@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ela Teyeb, portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css"></head><body>
+<div class="bg" aria-hidden="true"><span></span><span></span><span></span></div>
+<nav><a href="#apropos">À propos</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#idees">Idées</a><a href="#loisirs">Loisirs</a><a href="#contact">Contact</a></nav>
+<main>
+<header><img class="photo" src="photo (1).jpg" alt="Portrait d’Ela Teyeb">
+<h1>Ela Teyeb</h1><p>Étudiante en Informatique de Gestion à l’ESSECT, entre code, création vidéo et communication digitale.</p>
+<div class="stem"></div><div class="map"><div>Coder</div><div>Créer</div><div>Communiquer</div></div></header>
+
+<section id="apropos"><h2>À propos de moi</h2>
+<p>Je suis motivée, sérieuse et créative. Je souhaite développer mes compétences techniques et vivre de nouvelles expériences enrichissantes.</p>
+<ul class="chips"><li>Esprit d’équipe</li><li>Sens des responsabilités</li><li>Créativité</li><li>Sens du détail</li><li>Adaptation</li><li>Curiosité</li></ul></section>
+
+<section id="parcours"><h2>Mon parcours</h2><div class="time">
+<p><b>2025 à aujourd’hui</b><br>Licence d’Informatique de Gestion, 2e année, ESSECT</p>
+<p><b>2025</b><br>Baccalauréat en Sciences Expérimentales</p></div></section>
+
+<section id="competences"><h2>Ce que je sais faire</h2><div class="grid">
+<div class="box"><h3>Développement</h3><p>Java, C, HTML, CSS, SQL, modélisation et gestion des données</p></div>
+<div class="box"><h3>Création</h3><p>Montage vidéo avec CapCut, prototypage d’interfaces avec JustinMind</p></div>
+<div class="box"><h3>Vie associative</h3><p>Vidéos pour les événements et réseaux du club, projets de communication, organisation d’événements</p></div>
+<div class="box"><h3>Langues et certification</h3><p>Arabe (maternelle), français courant, anglais intermédiaire, allemand A1.2 en cours. Certification PIX.</p></div></div></section>
+
+<section id="idees"><h2>Mes idées en marketing digital</h2><p>Des concepts d’applications intelligentes. Touchez un nom pour voir son schéma.</p>
+<div class="tabs" id="tabs"></div><div class="box"><ol class="flow" id="flow" aria-live="polite"></ol></div></section>
+
+<section id="loisirs"><h2>Hors des cours</h2><div class="grid">
+<div class="box"><h3>🏋️‍♀️ Fitness et sport</h3></div><div class="box"><h3>🎬 Montage et contenu</h3></div><div class="box"><h3>💻 Nouvelles technologies</h3></div></div></section>
+</main>
+<footer id="contact"><h2>Me contacter</h2>
+<p><a href="https://www.linkedin.com/in/teyeb-ela-822297386" target="_blank" rel="noopener">Mon profil LinkedIn</a><br>
+<a href="mailto:elateyeb@gmail.com">elateyeb@gmail.com</a><br>29888275<br>Le Bardo, Tunis, Tunisie</p></footer>
+<script>
+const ideas={
+InfluMatch:["La marque décrit sa campagne","L’IA compare les profils d’influenceurs","Elle propose les meilleurs partenaires"],
+CollabPitch:["Le créateur choisit une marque","L’IA rédige une proposition personnalisée","Le créateur la relit et l’envoie"],
+InfluCheck:["On saisit un compte d’influenceur","L’IA analyse l’audience et l’engagement","La marque reçoit un score de fiabilité"],
+TrendSurfer:["Des agents surveillent le buzz","Ils repèrent les tendances utiles","Elles deviennent un calendrier éditorial"]};
+const t=document.getElementById('tabs'),f=document.getElementById('flow');
+function show(n){f.innerHTML=ideas[n].map(s=>'<li>'+s+'</li>').join('');[...t.children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===n))}
+Object.keys(ideas).forEach(n=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>show(n);t.append(b)});
+show('InfluMatch');
+</script></body></html>
